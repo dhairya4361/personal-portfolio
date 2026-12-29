@@ -482,3 +482,24 @@ body {
         padding: 22px;
     }
 }
+/* FIX ABOUT SECTION ON MOBILE */
+@media screen and (max-width: 600px) {
+
+    .about-content {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+        width: 100%;
+    }
+
+    .about-text,
+    .about-card {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .about-card {
+        margin: 0;
+    }
+}
